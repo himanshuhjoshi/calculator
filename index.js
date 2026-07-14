@@ -44,7 +44,9 @@ function operate(inputArray){
       break;
       case '-' : result = operandOne - operandTwo;
       break;
-      case '/' : result = operandOne / operandTwo;
+      case '/' : (operandTwo == 0) 
+                  ? userInput.value = "How am I supposed to divide nothing, HOW!" 
+                  : result = operandOne / operandTwo;
       break;
       case '%' : result = operandOne % operandTwo;
       break;
